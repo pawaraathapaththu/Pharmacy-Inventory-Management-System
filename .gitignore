@@ -1,0 +1,25 @@
+# Visual Studio cache
+.vs/
+
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet packages
+packages/
+
+# Temporary files
+*.tmp
+*.log
+*.cache
+
+# Windows files
+Thumbs.db
+Desktop.ini/E_Medicare_Management.zip
+/E2240344_Rport.pdf
