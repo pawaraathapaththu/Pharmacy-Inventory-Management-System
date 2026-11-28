@@ -21,5 +21,8 @@ packages/
 
 # Windows files
 Thumbs.db
-Desktop.ini/E_Medicare_Management.zip
+Desktop.ini
+
+# Project backups and documents
+/E_Medicare_Management.zip
 /E2240344_Rport.pdf
